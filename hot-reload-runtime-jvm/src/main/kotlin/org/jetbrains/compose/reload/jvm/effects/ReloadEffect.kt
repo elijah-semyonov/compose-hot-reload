@@ -25,4 +25,4 @@ internal fun getReloadEffects(): List<ReloadEffect> =
 
 @InternalHotReloadApi
 internal fun getReloadOverlayEffects(): List<ReloadOverlayEffect> =
-    listOf(GlitchOverlayEffect)
+    listOf(GlitchOverlayEffect, ReleaseWaveOverlayEffect)
